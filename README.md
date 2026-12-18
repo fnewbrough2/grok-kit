@@ -1,8 +1,12 @@
+![grok-kit — The mechanic's field kit for AI-agent environments](assets/grok-kit-readme-banner.png)
+
 # grok-kit
 
-A suite of open-source utilities to improve your Grok experience.
+**Export. Clean. Coordinate.**
 
-> **Disclaimer:** grok-kit is an independent open-source community project and is not affiliated with or endorsed by xAI.
+Running AI agents across real machines gets messy fast—exports drop context, memory bloats past limits, and shared folders turn into overwrite chaos. **`grok-kit`** is an independent, MIT-licensed community toolkit for Grok Bot operators who want to own, maintain, and move what their agents build. It brings three focused, zero-dependency utilities under one roof: **`botmove-export`** for portable bot and team migration, **`memfix`** for clean, truncation-safe memory hygiene, and **`agent-archive-protocol`** for checksum-verified, lock-safe handoffs across separate environments.
+
+*Independent open-source project; not affiliated with or endorsed by xAI.*
 
 ## The Suite
 
